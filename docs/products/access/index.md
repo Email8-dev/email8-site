@@ -1,7 +1,11 @@
 ---
-sidebar_position: 4
+sidebar_position: 1
+title: "Email8:Access - Product guide"
+sidebar_label: "Product guide"
+mdx:
+  format: md
+custom_edit_url: https://github.com/Email8-dev/email8-access/edit/main/PRODUCT.md
 ---
-
 # Email8:Access - mailbox protocol services
 
 The mailbox access protocols: IMAP (with full CAPABILITY handling),
@@ -20,11 +24,4 @@ authenticated APIs.
 - **Calendar & contacts sync** - CalDAV/CardDAV serve the same
   collaboration data Webmail shows over JMAP - one truth, two
   protocol surfaces.
-
-## Full documentation
-
-The complete detail lives in this product's sub-pages:
-
-- [Security](security) - the full document, harvested from the unit's repository at build time.
-- [Overview (repo README)](/docs/reference/access/) - the maintainer's README in the consolidated reference section.
 

@@ -1,7 +1,11 @@
 ---
-sidebar_position: 2
+sidebar_position: 1
+title: "Email8:Mta - Product guide"
+sidebar_label: "Product guide"
+mdx:
+  format: md
+custom_edit_url: https://github.com/Email8-dev/email8-mta/edit/main/PRODUCT.md
 ---
-
 # Email8:Mta - SMTP/LMTP transfer engine
 
 The mail transfer engine: SMTP/LMTP protocol handling, the durable
@@ -20,11 +24,4 @@ retries), DKIM signing, and DMARC/TLS-RPT report generation.
   key (keys are secret references); alignment is verifiable.
 - **DMARC & TLS-RPT** - aggregate reports generate on the declared
   schedule for the domain's senders and receivers.
-
-## Full documentation
-
-The complete detail lives in this product's sub-pages:
-
-- [Security](security) - the full document, harvested from the unit's repository at build time.
-- [Overview (repo README)](/docs/reference/mta/) - the maintainer's README in the consolidated reference section.
 

@@ -1,7 +1,11 @@
 ---
-sidebar_position: 3
+sidebar_position: 1
+title: "Email8:Store - Product guide"
+sidebar_label: "Product guide"
+mdx:
+  format: md
+custom_edit_url: https://github.com/Email8-dev/email8-store/edit/main/PRODUCT.md
 ---
-
 # Email8:Store - the mail data core
 
 The mail plane's data core: mailboxes, messages, folders, contacts,
@@ -22,11 +26,4 @@ against.
 - **Tenant isolation** - every mailbox row FORCE-RLS'd on `env_id`;
   a mailbox leak is a database-level impossibility, not an
   application convention.
-
-## Full documentation
-
-The complete detail lives in this product's sub-pages:
-
-- [Security](security) - the full document, harvested from the unit's repository at build time.
-- [Overview (repo README)](/docs/reference/store/) - the maintainer's README in the consolidated reference section.
 

@@ -1,7 +1,11 @@
 ---
 sidebar_position: 1
+title: "Webmail - Product guide"
+sidebar_label: "Product guide"
+mdx:
+  format: md
+custom_edit_url: https://github.com/Email8-dev/email8-webmail/edit/main/PRODUCT.md
 ---
-
 # Webmail - the browser mail client
 
 The browser mail experience: mail, calendar, and contacts over the
@@ -21,7 +25,4 @@ email8 services.
 ## Full documentation
 
 The complete detail lives in this product's sub-pages:
-
-- [Security](security) - the full document, harvested from the unit's repository at build time.
-- [Overview (repo README)](/docs/reference/webmail/) - the maintainer's README in the consolidated reference section.
 

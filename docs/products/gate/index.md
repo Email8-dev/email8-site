@@ -1,7 +1,11 @@
 ---
-sidebar_position: 5
+sidebar_position: 1
+title: "Email8:Gate - Product guide"
+sidebar_label: "Product guide"
+mdx:
+  format: md
+custom_edit_url: https://github.com/Email8-dev/email8-gate/edit/main/PRODUCT.md
 ---
-
 # Email8:Gate - the TLS front door
 
 The raw-TCP front door for the well-known mail ports (SMTP
@@ -21,11 +25,4 @@ instances at runtime.
 - **Runtime routing** - instances scale and restart (Captain
   upgrades) without Gate reconfiguration - the registry keys are the
   source of truth.
-
-## Full documentation
-
-The complete detail lives in this product's sub-pages:
-
-- [Security](security) - the full document, harvested from the unit's repository at build time.
-- [Overview (repo README)](/docs/reference/gate/) - the maintainer's README in the consolidated reference section.
 
