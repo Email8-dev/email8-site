@@ -1,1 +1,1 @@
-{"parameters":[{"name":"page","in":"path","description":"RFW page name","required":true,"schema":{"type":"string"}}]}
+{"parameters":[{"name":"page","in":"path","description":"SDUI page name","required":true,"schema":{"type":"string"}}]}
