@@ -113,5 +113,13 @@
       "href": "https://sentin8.dev/"
     }
   ],
-  "crossrefs": []
+  "crossrefs": [],
+  "ogCard": {
+    "motif": "envelope",
+    "descriptor": [
+      "SMTP with DKIM and DMARC, plus one store",
+      "for mail, contacts and calendars."
+    ],
+    "footer": "Mail  ·  Calendars  ·  Signed outbound"
+  }
 }
